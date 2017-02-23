@@ -1,3 +1,5 @@
+This documentation was copied from the [nightwatch-commands](https://github.com/mobify/nightwatch-commands) repository.
+
 ## Assertions
 
 #### elementsCount(selector, expected, message, callback)
